@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="DSL_Analyzer"
+run/main_scene="uid://vf04o26y8beh"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 

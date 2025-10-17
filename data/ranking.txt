@@ -1,0 +1,24 @@
+RANKED "1" {
+  name: "Bruno Rei",
+  score: 1005,
+}
+
+RANKED "2" {
+  name: "Bruno Araujo",
+  score: 465,
+}
+
+RANKED "3" {
+  name: "Bruno",
+  score: 315,
+}
+
+RANKED "4" {
+  name: "Bruno Bezerra",
+  score: 165,
+}
+
+RANKED "5" {
+  name: "Bruno Zika",
+  score: 105,
+}
